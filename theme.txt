@@ -1,0 +1,43 @@
+# Global properties
+title-text: ""
+desktop-image: "background_boxed.png"
+desktop-color: "#000000"
+terminal-font: "terminus_24.pf2"
+
+# --- PERSONAL GREETING ---
++ label {
+  top = 2%
+  left = 6%
+  width = 90%
+  align = "left"
+  text = "HELLO, NATHAN"
+  font = "terminus_36.pf2"
+  color = "#00ffff"
+}
+
+# --- THE BOOT MENU ---
++ boot_menu {
+  left = 7%    # A slight push from the far left edge of the box
+  top = 15%    # Starts the menu down a bit from the title
+  width = 36%  # This will comfortably fit inside your box
+  height = 45% # This should cover all 15 snapshots without hitting the bottom.
+  item_font = "terminus_24.pf2"
+  item_color = "#888888"
+  selected_item_color = "#00ffff"
+  item_icon_visible = true
+  item_icon_spacing = 15
+  icon_width = 32
+  icon_height = 32
+  item_spacing = 10
+}
+
+# --- THE WIRED MESSAGE ---
++ label {
+  top = 85%
+  left = 0
+  width = 100%
+  align = "center"
+  text = "PRESENT DAY... PRESENT TIME..."
+  font = "terminus_24.pf2"
+  color = "#ff00ff"
+}

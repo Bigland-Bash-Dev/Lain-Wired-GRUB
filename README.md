@@ -1,6 +1,10 @@
 # Lain-Wired-GRUB
 A Serial Experiments Lain themed GRUB bootloader theme.
 
+    <p align="center">
+  <img src="preview.jpg" width="800">
+</p>
+
 ## Features
 - Custom "Wired" aesthetic with glitch effects.
 - Optimized for 1920x1080 (tested on Arch Linux).

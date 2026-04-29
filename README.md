@@ -36,7 +36,7 @@ You can change the name by editing the theme.txt inside of /boot/grub/themes/the
 Dont forget to run sudo grub-mkconfig -o /boot/grub/grub.cfg test the new theme by giving your system a reboot :)
 
 
-## If you enjoy this theme please leave some love for lain ;)
+## If you enjoy this theme please feel free to leave a star on github! :)
 
 
 ## Future plans!!
